@@ -5,13 +5,13 @@
 Groovy是JVM的一个替代语言（替代是指可以用 Groovy 在Java平台上进行 Java 编程），使用方式基本与使用 Java代码的方式相同，该语言特别适合与Spring的动态语言支持一起使用，设计时充分考虑了Java集成，这使 Groovy 与 Java 代码的互操作很容易。（注意：不是指Groovy替代java，而是指Groovy和java很好的结合编程。
 ## 特性
 ### 基本特点
-1、 构建在强大的Java语言之上 并 添加了从Python，Ruby和Smalltalk等语言中学到的 诸多特征，例如动态类型转换、闭包和元编程（metaprogramming）支持。。
-2、为Java开发者提供了 现代最流行的编程语言特性，而且学习成本很低（几乎为零）。
-3、 支持DSL（Domain Specific Languages领域定义语言）和其它简洁的语法，让代码变得易于阅读和维护。
-4、受检查类型异常(Checked Exception)也可以不用捕获。
-5、 Groovy拥有处理原生类型，面向对象以及一个Ant DSL，使得创建Shell Scripts变得非常简单。
-6、在开发Web，GUI，数据库或控制台程序时 通过 减少框架性代码 大大提高了开发者的效率。
-7、支持单元测试和模拟（对象），可以 简化测试。
+1. 1、 构建在强大的Java语言之上 并 添加了从Python，Ruby和Smalltalk等语言中学到的 诸多特征，例如动态类型转换、闭包和元编程（metaprogramming）支持。。
+1. 2、为Java开发者提供了 现代最流行的编程语言特性，而且学习成本很低（几乎为零）。
+1. 3、 支持DSL（Domain Specific Languages领域定义语言）和其它简洁的语法，让代码变得易于阅读和维护。
+1. 4、受检查类型异常(Checked Exception)也可以不用捕获。
+1. 5、 Groovy拥有处理原生类型，面向对象以及一个Ant DSL，使得创建Shell Scripts变得非常简单。
+1. 6、在开发Web，GUI，数据库或控制台程序时 通过 减少框架性代码 大大提高了开发者的效率。
+1. 7、支持单元测试和模拟（对象），可以 简化测试。
 8、无缝集成 所有已经存在的 Java对象和类库。
 9、直接编译成Java字节码，这样可以在任何使用Java的地方 使用Groovy。[2] 
 10、支持函数式编程，不需要main函数。
